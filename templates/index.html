@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal Bot</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <h1>Personal Bot</h1>
+      <button id="resetBtn" type="button">Reset</button>
+    </header>
+
+    <section id="chatLog" class="chat-log" aria-live="polite"></section>
+
+    <form id="chatForm" class="composer">
+      <textarea id="messageInput" rows="3" placeholder="Type message..." required></textarea>
+      <button id="sendBtn" type="submit">Send</button>
+    </form>
+
+    <div id="status" class="status"></div>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
